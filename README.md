@@ -1,6 +1,6 @@
 # SEV para PDF (1 Página) — v2.2
 
-Extensão para **Google Chrome** (Manifest V3) que carrega e centraliza o mapa da SEV automaticamente e exporta o painel **Visualizar SEV** completo em um **PDF de 1 página**.
+Extensão para **Google Chrome** (Manifest V3) que carrega e centraliza o mapa da SEV automaticamente e exporta **1 SEV completa com todos os dados dela em 1 página só** (a partir do painel **Visualizar SEV**).
 
 ---
 
